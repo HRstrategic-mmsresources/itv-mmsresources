@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/", "destination": "https://script.google.com/a/~/macros/s/AKfycbxAMkV_AAlSiVhLgI7Xkh4KS2c7PpVZqHPxs9Y4E7q46scvjVDrCKfwQDTkeB1phDGC/exec", "permanent": false },
+    { "source": "/:kode([A-Za-z0-9]+)", "destination": "https://script.google.com/a/~/macros/s/AKfycbxAMkV_AAlSiVhLgI7Xkh4KS2c7PpVZqHPxs9Y4E7q46scvjVDrCKfwQDTkeB1phDGC/exec?f=:kode", "permanent": false }
+  ]
+}
